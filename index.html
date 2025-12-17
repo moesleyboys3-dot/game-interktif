@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPlay - Game Edukasi Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎮</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-gamepad"></i>
+                <h1>Edu<span>Play</span></h1>
+                <p class="subtitle">Belajar sambil Bermain</p>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home" class="active">Beranda</a></li>
+                    <li><a href="#level-select">Jenjang</a></li>
+                    <li><a href="#games">Game</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                </ul>
+            </nav>
+            <div class="mode-toggle">
+                <button id="modeToggle" aria-label="Toggle mode belajar/kuis">
+                    <i class="fas fa-book"></i>
+                    <span>Mode Belajar</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Selamat Datang di <span>EduPlay!</span></h2>
+                    <p>Website edukasi interaktif untuk semua jenjang pendidikan. Pilih jenjangmu dan mulailah belajar dengan cara yang menyenangkan!</p>
+                    <a href="#level-select" class="btn-primary">Mulai Bermain <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="hero-image">
+                    <div class="floating-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="floating-icon">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <div class="floating-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Anak belajar dengan komputer">
+                </div>
+            </div>
+        </section>
+
+        <!-- Level Selection -->
+        <section id="level-select" class="level-select">
+            <div class="container">
+                <h2 class="section-title">Pilih Jenjang Pendidikan</h2>
+                <p class="section-subtitle">Konten edukasi akan disesuaikan dengan jenjang yang dipilih</p>
+                
+                <div class="level-cards">
+                    <div class="level-card" data-level="sd">
+                        <div class="level-icon">
+                            <i class="fas fa-pencil-alt"></i>
+                        </div>
+                        <h3>Sekolah Dasar (SD)</h3>
+                        <p>Materi dasar untuk siswa SD kelas 1-6</p>
+                        <ul class="level-features">
+                            <li>Tebak Gambar</li>
+                            <li>Pilihan Ganda Sederhana</li>
+                            <li>Susun Kata</li>
+                        </ul>
+                        <button class="btn-level" data-level="sd">Pilih Jenjang</button>
+                    </div>
+                    
+                    <div class="level-card" data-level="smp">
+                        <div class="level-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3>Sekolah Menengah Pertama (SMP)</h3>
+                        <p>Materi menengah untuk siswa SMP</p>
+                        <ul class="level-features">
+                            <li>Pilihan Ganda</li>
+                            <li>True / False</li>
+                            <li>Drag & Drop</li>
+                        </ul>
+                        <button class="btn-level" data-level="smp">Pilih Jenjang</button>
+                    </div>
+                    
+                    <div class="level-card" data-level="sma">
+                        <div class="level-icon">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <h3>Sekolah Menengah Atas (SMA)</h3>
+                        <p>Materi lanjutan untuk siswa SMA</p>
+                        <ul class="level-features">
+                            <li>Pilihan Ganda Kompleks</li>
+                            <li>Drag & Drop</li>
+                            <li>True / False</li>
+                        </ul>
+                        <button class="btn-level" data-level="sma">Pilih Jenjang</button>
+                    </div>
+                    
+                    <div class="level-card" data-level="umum">
+                        <div class="level-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Umum</h3>
+                        <p>Pengetahuan umum untuk semua usia</p>
+                        <ul class="level-features">
+                            <li>Tebak Gambar</li>
+                            <li>Susun Kata</li>
+                            <li>Pilihan Ganda</li>
+                        </ul>
+                        <button class="btn-level" data-level="umum">Pilih Jenjang</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Game Selection -->
+        <section id="games" class="game-selection">
+            <div class="container">
+                <h2 class="section-title">Pilih Jenis Permainan</h2>
+                <p class="section-subtitle">Pilih jenis permainan yang ingin dimainkan</p>
+                
+                <div class="game-cards">
+                    <div class="game-card" data-game="pilihan-ganda">
+                        <div class="game-icon">
+                            <i class="fas fa-list-ol"></i>
+                        </div>
+                        <h3>Pilihan Ganda</h3>
+                        <p>Pilih jawaban yang tepat dari beberapa pilihan</p>
+                        <button class="btn-game" data-game="pilihan-ganda">Mainkan</button>
+                    </div>
+                    
+                    <div class="game-card" data-game="drag-drop">
+                        <div class="game-icon">
+                            <i class="fas fa-arrows-alt"></i>
+                        </div>
+                        <h3>Drag & Drop</h3>
+                        <p>Seret dan lepas item ke tempat yang benar</p>
+                        <button class="btn-game" data-game="drag-drop">Mainkan</button>
+                    </div>
+                    
+                    <div class="game-card" data-game="tebak-gambar">
+                        <div class="game-icon">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <h3>Tebak Gambar</h3>
+                        <p>Tebak nama dari gambar yang ditampilkan</p>
+                        <button class="btn-game" data-game="tebak-gambar">Mainkan</button>
+                    </div>
+                    
+                    <div class="game-card" data-game="susun-kata">
+                        <div class="game-icon">
+                            <i class="fas fa-font"></i>
+                        </div>
+                        <h3>Susun Kata</h3>
+                        <p>Susun huruf-huruf menjadi kata yang benar</p>
+                        <button class="btn-game" data-game="susun-kata">Mainkan</button>
+                    </div>
+                    
+                    <div class="game-card" data-game="true-false">
+                        <div class="game-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>True / False</h3>
+                        <p>Tentukan apakah pernyataan benar atau salah</p>
+                        <button class="btn-game" data-game="true-false">Mainkan</button>
+                    </div>
+                </div>
+                
+                <div class="game-display-area">
+                    <div class="game-info">
+                        <h3 id="gameTitle">Game Edukasi Interaktif</h3>
+                        <p id="gameDescription">Pilih jenjang pendidikan dan jenis permainan untuk memulai</p>
+                    </div>
+                    
+                    <div class="current-level">
+                        <h4>Jenjang yang Dipilih:</h4>
+                        <div class="level-badge" id="currentLevel">Belum dipilih</div>
+                    </div>
+                    
+                    <!-- Game Instructions -->
+                    <div class="instructions" id="gameInstructions">
+                        <h4><i class="fas fa-info-circle"></i> Petunjuk Bermain</h4>
+                        <ol>
+                            <li>Pilih jenjang pendidikan terlebih dahulu</li>
+                            <li>Pilih jenis permainan yang diinginkan</li>
+                            <li>Baca petunjuk permainan dengan seksama</li>
+                            <li>Jawab soal dengan benar untuk mendapatkan poin</li>
+                            <li>Lihat skor akhir dan dapatkan pesan motivasi</li>
+                        </ol>
+                    </div>
+                    
+                    <!-- Game Container (akan diisi oleh JavaScript) -->
+                    <div class="game-container" id="gameContainer">
+                        <div class="placeholder-game">
+                            <div class="placeholder-icon">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <h3>Belum ada game yang dipilih</h3>
+                            <p>Silakan pilih jenjang dan jenis permainan untuk memulai</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Score & Certificate Section -->
+        <section class="score-section">
+            <div class="container">
+                <div class="score-display">
+                    <h3>Skor Anda</h3>
+                    <div class="score-circle">
+                        <span id="currentScore">0</span>
+                        <span class="score-label">Poin</span>
+                    </div>
+                    <div class="score-message" id="scoreMessage">
+                        Mulailah bermain untuk mendapatkan poin!
+                    </div>
+                    <button class="btn-secondary" id="resetScore">Reset Skor</button>
+                </div>
+                
+                <div class="certificate">
+                    <h3>Sertifikat Prestasi</h3>
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <i class="fas fa-award"></i>
+                            <h4>Sertifikat EduPlay</h4>
+                        </div>
+                        <div class="certificate-body">
+                            <p>Diberikan kepada:</p>
+                            <h5 id="playerName">Pemain EduPlay</h5>
+                            <p>Atas partisipasi aktif dalam pembelajaran interaktif melalui platform EduPlay</p>
+                            <div class="certificate-score">
+                                Skor Tertinggi: <span id="highestScore">0</span> poin
+                            </div>
+                            <div class="certificate-date">
+                                Tanggal: <span id="certificateDate">-</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">Tentang EduPlay</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>EduPlay adalah platform edukasi interaktif berbasis web yang dirancang untuk siswa SD, SMP, SMA, dan masyarakat umum. Platform ini menawarkan berbagai jenis permainan edukatif yang dapat meningkatkan pemahaman dan pengetahuan pengguna.</p>
+                        <p>Dengan antarmuka yang ramah anak dan konten yang sesuai dengan jenjang pendidikan, EduPlay bertujuan untuk membuat pembelajaran menjadi lebih menyenangkan dan efektif.</p>
+                        <h4>Fitur Utama:</h4>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Konten sesuai jenjang pendidikan</li>
+                            <li><i class="fas fa-check-circle"></i> Berbagai jenis permainan edukatif</li>
+                            <li><i class="fas fa-check-circle"></i> Tampilan responsif (desktop & mobile)</li>
+                            <li><i class="fas fa-check-circle"></i> Feedback langsung untuk setiap jawaban</li>
+                            <li><i class="fas fa-check-circle"></i> Sistem skor dan sertifikat prestasi</li>
+                        </ul>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Siswa belajar bersama">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-gamepad"></i>
+                    <h3>Edu<span>Play</span></h3>
+                    <p>Belajar sambil Bermain</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Menu Cepat</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#level-select">Jenjang</a></li>
+                        <li><a href="#games">Game</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Kontak</h4>
+                    <p><i class="fas fa-envelope"></i> info@eduplay.com</p>
+                    <p><i class="fas fa-phone"></i> 0852-1252-2282</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EduPlay - Game Edukasi Interaktif by : Moesleyboys. Hak cipta dilindungi.</p>
+                <p>Dibuat dengan <i class="fas fa-heart"></i> untuk pendidikan Indonesia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Audio untuk feedback suara -->
+    <audio id="correctSound" preload="auto">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-correct-answer-tone-2870.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="wrongSound" preload="auto">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-wrong-answer-fail-notification-946.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
